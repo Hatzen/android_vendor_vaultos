@@ -11,6 +11,11 @@ PRODUCT_SYSTEM_DEFAULT_PROPERTIES += \
     config.disable_telephony=true \
     ro.setupwizard.ignore_sim_locale=true
 
+# Multi-User enabled (hidden) for Concept 015 Decoy User 10 ("Fake Phone")
+PRODUCT_SYSTEM_PROPERTIES += \
+    fw.max_users=4 \
+    fw.show_multiuserui=0
+
 # Default Bootanimation is set in device/shift/otter/BoardConfig.mk via TARGET_BOOTANIMATION
 
 # Runtime Resource Overlays (RRO)
